@@ -1,0 +1,22 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "img"
+public_folder: "/img"
+
+collections:
+  - name: "motos"
+    label: "Motos"
+    files:
+      - label: "Catálogo"
+        name: "catalogo"
+        file: "index.html"
+        fields:
+          - label: "Motos"
+            name: "motos"
+            widget: "list"
+            fields:
+              - { label: "Título", name: "titulo", widget: "string" }
+              - { label: "Cilindrada", name: "cilindrada", widget: "string" }
+              - { label: "Imagen", name: "imagen", widget: "string" }
